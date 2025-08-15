@@ -16,6 +16,7 @@ Architecture
 Reference
 
 -   [[API-Reference]]
+-   [[Auth-Endpoints]]
 -   [[Testing-and-QA]]
 -   [[Troubleshooting]]
 -   [[How-to-Publish-to-GitHub-Wiki]]
