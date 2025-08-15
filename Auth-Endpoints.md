@@ -42,6 +42,10 @@ Login
 }
 ```
 
+-   Authorities (roles)
+    -   The `user.authorities` array contains role names.
+    -   Possible values: `ROLE_USER`, `ROLE_ADMIN`.
+
 Refresh Token
 
 -   Method: POST
