@@ -12,6 +12,7 @@ Login
 -   Method: POST
 -   Path: `/api/auth/login`
 -   Auth: Not required
+-   Source: [AuthController.kt: login](https://github.com/jjoonleo/Bookquiz-back/blob/main/src/main/kotlin/kr/co/bookquiz/api/controller/AuthController.kt#L30-L39)
 -   Request
 
 ```json
@@ -46,6 +47,7 @@ Refresh Token
 -   Method: POST
 -   Path: `/api/auth/refresh`
 -   Auth: Not required (uses refresh token in body)
+-   Source: [AuthController.kt: refresh](https://github.com/jjoonleo/Bookquiz-back/blob/main/src/main/kotlin/kr/co/bookquiz/api/controller/AuthController.kt#L41-L50)
 -   Request
 
 ```json
@@ -69,6 +71,7 @@ Logout
 -   Method: POST
 -   Path: `/api/auth/logout`
 -   Auth: Bearer token required
+-   Source: [AuthController.kt: logout](https://github.com/jjoonleo/Bookquiz-back/blob/main/src/main/kotlin/kr/co/bookquiz/api/controller/AuthController.kt#L52-L61)
 -   Request: empty body
 -   Response
 
@@ -81,6 +84,7 @@ Signup
 -   Method: POST
 -   Path: `/api/auth/signup`
 -   Auth: Not required
+-   Source: [AuthController.kt: signup](https://github.com/jjoonleo/Bookquiz-back/blob/main/src/main/kotlin/kr/co/bookquiz/api/controller/AuthController.kt#L63-L72)
 -   Request
 
 ```json
@@ -123,6 +127,7 @@ Availability Checks
     -   `/api/auth/check-email?email=john@example.com`
     -   `/api/auth/check-phone?phoneNumber=%2B821012345678`
 -   Auth: Not required
+-   Source: [AuthController.kt: checks](https://github.com/jjoonleo/Bookquiz-back/blob/main/src/main/kotlin/kr/co/bookquiz/api/controller/AuthController.kt#L74-L108)
 -   Response `data`
 
 ```json
